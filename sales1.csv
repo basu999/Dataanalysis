@@ -1,0 +1,16 @@
+Product_ID,Category,Sales,Profit,Discount,Region,Customer_Age
+P101,Electronics,5000,800,0.1,North,25
+P102,Furniture,3000,400,0.15,South,32
+P103,Clothing,1500,200,0.05,East,28
+P104,Electronics,7000,1200,0.2,West,40
+P105,Furniture,2500,350,0.1,North,36
+P106,Clothing,1800,250,0.08,South,22
+P107,Electronics,6500,1000,0.12,East,30
+P108,Furniture,2800,300,0.18,West,45
+P109,Clothing,1200,150,0.07,North,27
+P110,Electronics,7200,1300,0.15,South,34
+P111,Furniture,3100,420,0.11,East,29
+P112,Clothing,1600,210,0.06,West,31
+P113,Electronics,5400,900,0.14,North,38
+P114,Furniture,2600,330,0.09,South,41
+P115,Clothing,1400,180,0.05,East,24
